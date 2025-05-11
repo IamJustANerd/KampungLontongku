@@ -1,6 +1,11 @@
 import { createBrowserRouter } from "react-router-dom";
 import Root from "./Root";
 import Home from "./Home";
+import AboutUs from "./AboutUs"
+import Error from "./Error"
+import Berita from "./Berita"
+import NewsDetail from "./NewsDetail";
+import Kontak from "./Kontak"
 
 const router = createBrowserRouter([
   {
@@ -11,8 +16,24 @@ const router = createBrowserRouter([
         path: "/",
         element: <Home />,
       },
+      {
+        path: "/tentangKami",
+        element: <AboutUs />,
+      },
+      {
+        path: "/berita",
+        element: <Berita />,
+      },
+      {
+        path: "/news/:id",
+        element: <NewsDetail />,
+      },
+      {
+        path: "/kontak",
+        element: <Kontak />,
+      }
     ],
-    // errorElement: <Error />, # Note [mikel]: lihat dulu mau dipakai atau enggak 
+    errorElement: <Error />,
   },
 ]);
 

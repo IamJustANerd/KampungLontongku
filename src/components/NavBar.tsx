@@ -14,7 +14,7 @@ const NavBar = () => {
       <div className="hidden md:flex z-30 w-full flex-row items-center justify-between py-4 sticky top-0">
         <div className="flex w-[50%] pl-[2rem] items-center justify-start">
           <img src={Logo} className='h-[4rem]' alt="Logo"></img>
-          <div className="ml-[2rem] md:text-[24px] lg:text-[36px] text-yellow-1 transition-colors font-troy">
+          <div className="z-40 ml-[2rem] md:text-[24px] lg:text-[36px] text-yellow-1 transition-colors font-troy [text-shadow:_-1px_-1px_0_#B8860B,1px_-1px_0_#B8860B,_-1px_1px_0_#B8860B,1px_1px_0_#B8860B]">
             LONTONGKU
           </div>
         </div>
@@ -45,16 +45,16 @@ const NavBar = () => {
           <div className="z-40 flex text-white-1 items-center justify-center h-full py-[1rem] font-fredoka
                           space-x-4 md:space-x-4 lg:space-x-6 text-[12px] lg:text-[16px] px-[1rem] md:px-[1rem] lg:px-[1.5rem]">
             <div className="hover:text-dark transition-colors">
-              <a href="#" className="">Beranda</a>
+              <a href="/" className="">Beranda</a>
             </div>
             <div className="hover:text-dark transition-colors">
-              <a href="#" className="">Tentang Kami</a>
+              <a href="/tentangKami" className="">Tentang Kami</a>
             </div>
             <div className="hover:text-dark transition-colors">
-              <a href="#" className="">Berita</a>
+              <a href="/berita" className="">Berita</a>
             </div>
             <div className="hover:text-dark transition-colors">
-              <a href="#" className="">Kontak</a>
+              <a href="/kontak" className="">Kontak</a>
             </div>
           </div>
         </div>
@@ -117,28 +117,28 @@ const NavBar = () => {
           >
             <div className="flex flex-col space-y-6 text-center font-fredoka">
               <a 
-                href="#" 
+                href="/" 
                 className="text-white text-xl py-2 hover:text-green-3 transition-colors border-b-1 border-b-gray-700"
                 onClick={toggleMenu}
               >
                 Beranda
               </a>
               <a 
-                href="#" 
+                href="/tentangKami" 
                 className="text-white text-xl py-2 hover:text-green-3 transition-colors border-b-1 border-b-gray-700"
                 onClick={toggleMenu}
               >
                 Tentang Kami
               </a>
               <a 
-                href="#" 
+                href="/berita" 
                 className="text-white text-xl py-2 hover:text-green-3 transition-colors border-b-1 border-b-gray-700"
                 onClick={toggleMenu}
               >
                 Berita
               </a>
               <a 
-                href="#" 
+                href="/kontak" 
                 className="text-white text-xl py-2 hover:text-green-3 transition-colors border-b-1 border-b-gray-700"
                 onClick={toggleMenu}
               >

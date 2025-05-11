@@ -20,10 +20,10 @@ function Footer() {
               <li className="inline-block px-3 py-2 mt-5 font-bold tracking-wide uppercase md:mt-0">
                 Ayo Kunjungi
               </li>
-              <li><a href="#_" className="inline-block px-3 py-2 no-underline hover:text-green-3">Beranda</a></li>
-              <li><a href="#_" className="inline-block px-3 py-2 no-underline hover:text-green-3">Tentang Kami</a></li>
-              <li><a href="#_" className="inline-block px-3 py-2 no-underline hover:text-green-3">Berita Terbaru</a></li>
-              <li><a href="#_" className="inline-block px-3 py-2 no-underline hover:text-green-3">Hubungi Kami</a></li>
+              <li><a href="/" className="inline-block px-3 py-2 no-underline hover:text-green-3">Beranda</a></li>
+              <li><a href="/tentangKami" className="inline-block px-3 py-2 no-underline hover:text-green-3">Tentang Kami</a></li>
+              <li><a href="/berita" className="inline-block px-3 py-2 no-underline hover:text-green-3">Berita Terbaru</a></li>
+              <li><a href="/kontak" className="inline-block px-3 py-2 no-underline hover:text-green-3">Hubungi Kami</a></li>
             </ul>
             <div className="flex flex-col w-full text-green-1">
               <div className="flex flex-col justify-start">
