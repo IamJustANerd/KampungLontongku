@@ -15,7 +15,7 @@ const contacts = [
 export default function Home() {
   return (
     <>
-      <div className="bg-gray-2 select-none">
+      <div className="bg-gray-2">
         <div className="relative flex flex-col h-full w-full">
           <NavBar />
 

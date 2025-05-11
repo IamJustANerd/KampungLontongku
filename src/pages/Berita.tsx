@@ -1,6 +1,5 @@
 import NavBar from "../components/NavBar";
 import Footer from "../components/Footer";
-import Logo from "../assets/logo.gif";
 import { NewsItem, beritaCardData } from "../constant/berita/cardData";
 
 // Slide 1
@@ -120,7 +119,7 @@ const NewsCard: React.FC<NewsCardProps> = ({ newsItem }) => {
 export default function Home() {
   return (
     <>
-      <div className="bg-yellow-2 select-none">
+      <div className="bg-yellow-2">
         <div className="relative flex flex-col h-full w-full">
           <NavBar />
 
