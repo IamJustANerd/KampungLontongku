@@ -2,7 +2,7 @@ import { useState } from "react";
 
 import NavBar from "../components/NavBar"
 import Footer from "../components/Footer";
-import Logo from "../assets/logo.gif"
+import Logo from "../assets/logo.png"
 
 // Slide 1
 import Background1 from "../assets/landingPage/placeHolder1.jpg"
@@ -19,6 +19,9 @@ import Ikon from "../assets/landingPage/IkonYud.png"
 import Kipas1 from "../assets/landingPage/Kipas1Yud.png"
 import Kipas2 from "../assets/landingPage/Kipas2Yud.png"
 import Judul from "../assets/landingPage/JudulYud.png"
+
+// Slide 4
+import KucingTidur from "../assets/logo.gif"
 
 
 export default function Home() {
@@ -68,21 +71,25 @@ export default function Home() {
             />
           </div>
 
-          <div className="z-1 text-[36px] md:text-[36px] lg:text-[48px] text-white-1 leading-[1.2] mt-[1rem] md:mt-[2rem] w-full flex flex-row justify-between">
+          <div className="z-1 text-[36px] md:text-[36px] lg:text-[48px] text-yellow-1 font-semibold leading-[1.2] mt-[1rem] md:mt-[2rem] w-full flex flex-row justify-between">
             <div className="flex w-0 md:w-[50%] md:max-w-[50%]"></div>
-            <div
-              className="flex flex-col w-[100%] md:w-[50%] md:max-w-[50%] md:pr-[2rem] pl-[1rem] md:pl-[0rem] md:items-baseline"
-            >
-              <div className="font-troy">WELCOME </div>
-
-              <div>
-                <span className="font-garamond text-[60px] leading-[0.5] md:leading-[0.8]">
-                  to{" "}
-                </span>
-                <span className="font-troy">KAMPUNG</span>
+            <div className="flex flex-col w-[100%] md:w-[50%] md:max-w-[50%] md:pr-[2rem] pl-[1rem] md:pl-[0rem] md:items-baseline">
+              <div className="font-troy [text-shadow:_-1px_-1px_0_#B8860B,1px_-1px_0_#B8860B,_-1px_1px_0_#B8860B,1px_1px_0_#B8860B]">
+                WELCOME{" "}
               </div>
 
-              <div className="font-troy">LONTONGKU</div>
+              <div>
+                <span className="font-garamond text-[60px] leading-[0.5] md:leading-[0.8] [text-shadow:_-1px_-1px_0_#B8860B,1px_-1px_0_#B8860B,_-1px_1px_0_#B8860B,1px_1px_0_#B8860B]">
+                  to{" "}
+                </span>
+                <span className="font-troy [text-shadow:_-1px_-1px_0_#B8860B,1px_-1px_0_#B8860B,_-1px_1px_0_#B8860B,1px_1px_0_#B8860B]">
+                  KAMPUNG
+                </span>
+              </div>
+
+              <div className="font-troy [text-shadow:_-1px_-1px_0_#B8860B,1px_-1px_0_#B8860B,_-1px_1px_0_#B8860B,1px_1px_0_#B8860B]">
+                LONTONGKU
+              </div>
 
               <a href="/aboutUs">
                 <div
@@ -435,7 +442,7 @@ export default function Home() {
           {/* Slide 3 - History */}
           <div className="h-[135rem] md:h-[160rem] lg:h-[230rem] relative bg-white-1">
             <p className="text-center text-[36px] md:text-[36px] lg:text-[48px] font-troy mt-[2rem] md:h-[5rem] lg:h-[10rem]">
-              SEJARAH KAMI
+              TIPS MENGUNJUNGI KAMI
             </p>
 
             {/* Sticky */}
@@ -444,13 +451,12 @@ export default function Home() {
                 <div className="ml-[1rem] md:ml-[2rem] font-fredoka h-[20rem] md:h-[25rem] lg:h-[35rem] pr-[1rem] md:pr-[2rem] flex flex-col items-center justify-center">
                   <div className="flex flex-col">
                     <p className="text-[24px] md:text-[36px] lg:text-[48px] text-left">
-                      1945
+                      1. Pakai Motor
                     </p>
                     <p className="text-[12px] md:text-[16px] lg:text-[24px] text-ellipsis text-justify">
-                      Kapten Amerika berhasil mengalahkan Red Skull, tetapi dia
-                      juga kehilangan nyawanya. Professor Hank Pym, teman dekat
-                      Kapten Amerika, bersumpah untuk melindungi planet bumi
-                      sebagai penggantinya
+                      Karena akses jalan yang terbatas, sangat disarankan untuk
+                      memakai motor sebagai media transportasi ya, biar
+                      perjalanananmu lancar
                     </p>
                   </div>
                 </div>
@@ -460,11 +466,11 @@ export default function Home() {
                 <div className="ml-[1rem] md:ml-[2rem] font-fredoka h-[20rem] md:h-[25rem] lg:h-[35rem] pr-[2rem] flex flex-col items-center justify-center">
                   <div className="flex flex-col">
                     <p className="text-[24px] md:text-[36px] lg:text-[48px] text-left">
-                      1957
+                      3. Jangan Datang di Sore Hari
                     </p>
                     <p className="text-[12px] md:text-[16px] lg:text-[24px] text-ellipsis text-justify">
-                      Professor Hank Pym melakukan ekspansi ke Indonesia dan
-                      membangun sebuah kampus teknologi super canggih yaitu ITS
+                      Umumnya, mayoritas produsen lontong beristirahat pada
+                      waktu sore
                     </p>
                   </div>
                 </div>
@@ -474,11 +480,11 @@ export default function Home() {
                 <div className="ml-[1rem] md:ml-[2rem] font-fredoka h-[20rem] md:h-[25rem] lg:h-[35rem] pr-[2rem] flex flex-col items-center justify-center">
                   <div className="flex flex-col">
                     <p className="text-[24px] md:text-[36px] lg:text-[48px] text-left">
-                      2004
+                      5. Berikan Senyum Terbaikmu
                     </p>
                     <p className="text-[12px] md:text-[16px] lg:text-[24px] text-ellipsis text-justify">
-                      Mikel diaktifkan dan mulai beraksi untuk melindungi bumi
-                      dari serangan kelompok jahat bernama "Hydra"
+                      Di Kampung Lontongku, satu senyumanmu akan dibalas dengan
+                      seribu kehangatan~
                     </p>
                   </div>
                 </div>
@@ -527,11 +533,11 @@ export default function Home() {
                 <div className="mr-[2rem] font-fredoka h-[20rem] md:h-[25rem] lg:h-[35rem] pl-[2rem] flex flex-col items-center justify-center">
                   <div className="flex flex-col">
                     <p className="text-[24px] md:text-[36px] lg:text-[48px] text-right">
-                      1950
+                      2. Kabari Sebelum Berkunjung
                     </p>
                     <p className="text-[12px] md:text-[16px] lg:text-[24px] text-ellipsis text-justify">
-                      Professor Hank Pym diam-diam membangun sebuah lab rahasia
-                      bernama "Oscorp" untuk memproduksi tentara super :O
+                      Sebelum datang, jangan lupa janjian dengan produsen
+                      lontongnya dulu ya
                     </p>
                   </div>
                 </div>
@@ -541,11 +547,12 @@ export default function Home() {
                 <div className="mr-[2rem] font-fredoka h-[20rem] md:h-[25rem] lg:h-[35rem] pl-[2rem] flex flex-col items-center justify-center">
                   <div className="flex flex-col">
                     <p className="text-[24px] md:text-[36px] lg:text-[48px] text-right">
-                      1990
+                      4. Sistem Prapesan
                     </p>
                     <p className="text-[12px] md:text-[16px] lg:text-[24px] text-ellipsis text-justify">
-                      Professor Hank Pym berhasil membuat prototype tentara
-                      super pertama yang diberi kode "Mikel"
+                      Kalau kamu mau beli lontong, kamu harus menghubungi
+                      produsen & pesan terlebih dahulu ya. Tujuannya adalah agar
+                      lontongnya bisa disiapin dulu oleh produsennya
                     </p>
                   </div>
                 </div>
@@ -557,7 +564,7 @@ export default function Home() {
             <div className="absolute bottom-0 left-0 w-full z-[20] pointer-events-none">
               <div className="absolute bottom-0 w-full h-[20rem] md:h-[25rem] lg:h-[40rem] bg-green-2 flex justify-center items-center px-[1rem] md:px-[2rem]">
                 <p className="text-green-3 text-[24px] md:text-[24px] lg:text-[36px] font-troy text-justify md:text-center">
-                  "Sedikit demi sedikit lama-lama semakin sayang" - Mikel
+                  "Kampung Lontongku – Surga Lontong Nusantara"
                 </p>
               </div>
             </div>

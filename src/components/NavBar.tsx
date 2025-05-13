@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import Logo from "../assets/logo.gif"
+import Logo from "../assets/logo.png"
 
 const NavBar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);

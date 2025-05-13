@@ -2,13 +2,13 @@ import NavBar from "../components/NavBar";
 import Footer from "../components/Footer";
 
 // Slide 1
-import Background1 from "../assets/berita/placeHolder1.jpg";
+import Background1 from "../assets/kontak/placeHolder1.jpg";
 
 // Slide 2
 const contacts = [
-  { name: "Mikel", number: "628978339685" },
-  { name: "Mikel Ganteng", number: "628978339685" },
-  { name: "Mikel Super Ganteng", number: "628978339685" },
+  { name: "Pak Soleh", number: "6288989926873" },
+  { name: "Bu Fifi", number: "62"},
+  { name: "Segera hadir...", number: "0"},
   // Butuh data ges
 ];
 

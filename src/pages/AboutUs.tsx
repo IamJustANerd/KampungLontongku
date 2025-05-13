@@ -18,21 +18,21 @@ import Location from "../assets/aboutUs/lokasi.png"
 
 export default function Home() {
   const slides = [
-    {
-      image: Sigma,
-      quote: "Ini bukan hanya soal lontong, tetapi tradisi dan masa depan kita juga",
-      description: "Power Ranger Merah, Mas Sigma 1",
-    },
-    {
-      image: Sigma,
-      quote: "HOREEEEEE AKU JADI PRESIDENNNNN",
-      description: "Presiden Wakanda, Mas Sigma 2",
-    },
-    {
-      image: Sigma,
-      quote: "Bolanya mana? Kok lontong semua?",
-      description: "Pelatih Sepak Bola EMYU, Mas Sigma 3",
-    },
+    // {
+    //   image: Sigma,
+    //   quote: "Ini bukan hanya soal lontong, tetapi tradisi dan masa depan kita juga",
+    //   description: "Power Ranger Merah, Mas Sigma 1",
+    // },
+    // {
+    //   image: Sigma,
+    //   quote: "HOREEEEEE AKU JADI PRESIDENNNNN",
+    //   description: "Presiden Wakanda, Mas Sigma 2",
+    // },
+    // {
+    //   image: Sigma,
+    //   quote: "Bolanya mana? Kok lontong semua?",
+    //   description: "Pelatih Sepak Bola EMYU, Mas Sigma 3",
+    // },
     {
       image: Sigma,
       quote: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut mikel ganteng et dolore magna aliqua.",
@@ -191,7 +191,7 @@ export default function Home() {
           <div className="flex flex-row mt-[8rem] md:mt-[12rem] mb-[4rem] px-[1rem] md:px-[2rem] md:gap-[2rem]">
             {/* Parallax image with overlay */}
             <div
-              className="relative w-1/2 rounded-[1rem] h-[20rem] md:h-[30rem] lg:h-[40rem] bg-fixed bg-center bg-cover"
+              className="relative w-1/2 rounded-[1rem] aspect-square bg-fixed bg-center bg-cover"
               style={{ backgroundImage: `url(${Location})` }}
             >
               <div className="absolute inset-0 bg-gradient-to-b from-transparent to-yellow-3 opacity-50 rounded-b-[1rem]"></div>
@@ -202,7 +202,7 @@ export default function Home() {
                 KUNJUNGI KAMI
               </div>
               <div className="font-fredoka text-white-1 text-[10px] md:text-[18px] lg:text-[24px] text-ellipsis text-justify">
-                Kampung Lontongku terletak di Jalan Satu, Kelurahan Dua, Kecamatan Tiga. Kami tunggu kedatanganmu ya~ 
+                Kampung Lontongku terletak di Jalan 12, Kelurahan Wonokusumo, Kecamatan Semampir, Surabaya. Kami tunggu kedatanganmu ya~ 
               </div>
 
               <a href="/aboutUs">
