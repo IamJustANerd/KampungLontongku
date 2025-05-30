@@ -6,7 +6,7 @@ import Footer from "../components/Footer";
 
 // Slide 1
 import Background1 from "../assets/landingPage/placeHolder1.jpg"
-import Background2 from "../assets/landingPage/placeHolder2.JPG"
+import Background2 from "../assets/landingPage/placeHolder2.jpg"
 
 // Slide 2
 import AboutUsLogo from "../assets/landingPage/aboutUs.png"
