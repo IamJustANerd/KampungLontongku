@@ -1,1 +1,52 @@
 @import "tailwindcss";
+
+@theme {
+  --color-dark: #1e1e1e;
+  --color-light: #F3F3F3;
+
+  --color-none: #000000;
+  --color-green-1: #6B8E23;
+  --color-green-2: #98B86B;
+  --color-green-3: #556B2F;
+  --color-green-4: #0F9D58;
+  --color-green-5: #25D366;
+  --color-white-1: #F5F5DC;
+  --color-white-2: #FFFFF0;
+  --color-white-3: #E0E0C0;
+  --color-brown-1: #8B4513;
+  --color-brown-2: #DEB887;
+  --color-brown-3: #A0522D;
+  --color-brown-4: #5C3317;
+  --color-brown-5: #F0D2B0;
+  --color-brown-6: #B8860B;
+  --color-blue-1: #B0E0E6;
+  --color-blue-2: #D0F0F8;
+  --color-blue-3: #6CA6B7;
+  --color-blue-4: #4285F4;
+  --color-yellow-1: #FFD700;
+  --color-yellow-2: #FFF8B0;
+  --color-yellow-3: #B8860B;
+  --color-yellow-4: #FBBB05;
+  --color-red-1: #E94335;
+  --color-gray-1: #757575;
+  --color-gray-2: #9E9E9E;
+
+  --font-garamond: "garamond";
+  --font-fredoka: "fredoka";
+  --font-troy: "troy";
+}
+
+@font-face {
+  font-family: "troy";
+  src: url("./assets/fonts/troy.otf");
+}
+
+@font-face {
+  font-family: "fredoka";
+  src: url("./assets/fonts/Fredoka-Regular.ttf");
+}
+
+@font-face {
+  font-family: "garamond";
+  src: url("./assets//fonts//EBGaramond-Italic.ttf");
+}
