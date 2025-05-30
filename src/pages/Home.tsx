@@ -2,7 +2,7 @@ import { useState } from "react";
 
 import NavBar from "../components/NavBar"
 import Footer from "../components/Footer";
-import Logo from "../assets/logo.png"
+// import Logo from "../assets/logo.png"
 
 // Slide 1
 import Background1 from "../assets/landingPage/placeHolder1.jpg"
@@ -23,8 +23,7 @@ import Kipas2 from "../assets/landingPage/Kipas2Yud.png"
 import Judul from "../assets/landingPage/JudulYud.png"
 
 // Slide 4
-import KucingTidur from "../assets/logo.gif"
-
+// import KucingTidur from "../assets/logo.gif"
 
 export default function Home() {
   const slides = [
