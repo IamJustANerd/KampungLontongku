@@ -95,7 +95,7 @@ export default function NewsDetail() {
                   <img
                     src={image}
                     alt={`Dokumentasi ${index + 1}`}
-                    className="w-full h-48 object-cover"
+                    className="w-full h-48 md:h-[16rem] object-cover"
                   />
                 </div>
               ))}

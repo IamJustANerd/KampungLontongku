@@ -50,13 +50,13 @@ const NewsCard: React.FC<NewsCardProps> = ({ newsItem }) => {
         {/* Author and Date */}
         <div className="flex items-center mt-auto pt-4">
           {/* Untuk sementara, image penulis tidak dipakai dulu biar ga berat2 amat */}
-          {/* {newsItem.authorImg && (
+          {newsItem.authorImg && (
             <img
               src={newsItem.authorImg}
               alt={newsItem.author}
               className="w-8 h-8 rounded-full mr-3 object-cover"
             />
-          )} */}
+          )}
 
           <div>
             <p className="text-sm font-fredoka text-yellow-3">

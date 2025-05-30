@@ -1,4 +1,4 @@
-import { useState } from "react";
+// import { useState } from "react";
 
 import NavBar from "../components/NavBar"
 import Footer from "../components/Footer";
@@ -9,46 +9,46 @@ import mission from "../assets/aboutUs/mission.png"
 import value from "../assets/aboutUs/value.png"
 
 // Slide 3
-import Sigma from "../assets/aboutUs/sigma.jpg"
-import LeftButton from "../assets/aboutUs/leftButton.svg"
-import RightButton from "../assets/aboutUs/rightButton.svg"
+// import Sigma from "../assets/aboutUs/sigma.png"
+// import LeftButton from "../assets/aboutUs/leftButton.svg"
+// import RightButton from "../assets/aboutUs/rightButton.svg"
 
 // Slide 4
 import Location from "../assets/aboutUs/lokasi.png"
 
 export default function Home() {
-  const slides = [
-    // {
-    //   image: Sigma,
-    //   quote: "Ini bukan hanya soal lontong, tetapi tradisi dan masa depan kita juga",
-    //   description: "Power Ranger Merah, Mas Sigma 1",
-    // },
-    // {
-    //   image: Sigma,
-    //   quote: "HOREEEEEE AKU JADI PRESIDENNNNN",
-    //   description: "Presiden Wakanda, Mas Sigma 2",
-    // },
-    // {
-    //   image: Sigma,
-    //   quote: "Bolanya mana? Kok lontong semua?",
-    //   description: "Pelatih Sepak Bola EMYU, Mas Sigma 3",
-    // },
-    {
-      image: Sigma,
-      quote: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut mikel ganteng et dolore magna aliqua.",
-      description: "Si Paling Lorem Ipsum, Mas Sigma 4",
-    }
-  ];
+  // const slides = [
+  //   {
+  //     image: Sigma,
+  //     quote: "Ini bukan hanya soal lontong, tetapi tradisi dan masa depan kita juga",
+  //     description: "Power Ranger Merah, Mas Sigma 1",
+  //   },
+  //   {
+  //     image: Sigma,
+  //     quote: "HOREEEEEE AKU JADI PRESIDENNNNN",
+  //     description: "Presiden Wakanda, Mas Sigma 2",
+  //   },
+  //   {
+  //     image: Sigma,
+  //     quote: "Bolanya mana? Kok lontong semua?",
+  //     description: "Pelatih Sepak Bola EMYU, Mas Sigma 3",
+  //   },
+  //   {
+  //     image: Sigma,
+  //     quote: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut mikel ganteng et dolore magna aliqua.",
+  //     description: "Si Paling Lorem Ipsum, Mas Sigma 4",
+  //   }
+  // ];
 
-  const [current, setCurrent] = useState(0);
+  // const [current, setCurrent] = useState(0);
 
-  const nextSlide = () => {
-    setCurrent((prev) => (prev + 1) % slides.length);
-  };
+  // const nextSlide = () => {
+  //   setCurrent((prev) => (prev + 1) % slides.length);
+  // };
 
-  const prevSlide = () => {
-    setCurrent((prev) => (prev - 1 + slides.length) % slides.length);
-  };
+  // const prevSlide = () => {
+  //   setCurrent((prev) => (prev - 1 + slides.length) % slides.length);
+  // };
 
   return (
     <>
@@ -61,13 +61,16 @@ export default function Home() {
             <div className="flex flex-col w-full">
               <div className="text-[36px] md:text-[64px] lg:text-[96px] mt-[30vh] md:mt-0 text-left md:text-center px-[1rem] md:px-[2rem]">
                 <div className="font-troy leading-[0.7]">KENALAN YUK</div>
-                <div className="font-garamond text-[36px] md:text-[60px] lg:text-[60px] leading-[1.3] md:leading-[1.8]">dengan</div>
+                <div className="font-garamond text-[36px] md:text-[60px] lg:text-[60px] leading-[1.3] md:leading-[1.8]">
+                  dengan
+                </div>
                 <div className="font-troy">KAMPUNG</div>
                 <div className="font-troy">LONTONGKU!</div>
               </div>
 
               <div className="text-[16px] md:text-[24px] lg:text-[24px] w-full md:w-1/2 h-fit mx-auto mt-[1rem] text-left md:text-center px-[1rem] md:px-[2rem] text-ellipsis">
-                Temukan cerita, semangat, dan cita rasa khas dari kampung penghasil lontong yang penuh kehangatan ini
+                Temukan cerita, semangat, dan cita rasa khas dari kampung
+                penghasil lontong yang penuh kehangatan ini
               </div>
             </div>
           </div>
@@ -81,7 +84,10 @@ export default function Home() {
                   VISI KAMI
                 </div>
                 <div className="font-fredoka text-[10px] md:text-[18px] lg:text-[24px] px-[1rem] md:px-[2rem] text-ellipsis text-justify">
-                  Kampung Lontongku berkomitmen untuk menjadi ikon kuliner tradisional yang berdaya saing, berkelanjutan, dan menginspirasi masyarakat dalam melestarikan warisan budaya lokal.
+                  Kampung Lontongku berkomitmen untuk menjadi ikon kuliner
+                  tradisional yang berdaya saing, berkelanjutan, dan
+                  menginspirasi masyarakat dalam melestarikan warisan budaya
+                  lokal.
                 </div>
               </div>
               <div className="flex w-1/2 aspect-square bg-white-1 overflow-hidden items-center justify-center">
@@ -99,7 +105,7 @@ export default function Home() {
                   MISI KAMI
                 </div>
                 <ul className="font-fredoka text-[7px] md:text-[18px] lg:text-[24px] pr-[1rem] md:pr-[2rem] pl-[2rem] md:pl-[3rem] list-disc text-justify">
-                  <li>Melestarikan resep lontong tradisional</li>  
+                  <li>Melestarikan resep lontong tradisional</li>
                   <li>Memberdayakan warga melalui pelatihan dan kolaborasi</li>
                   <li>Meningkatkan kualitas dan pemasaran produk</li>
                   <li>Membangun citra sebagai destinasi wisata kuliner</li>
@@ -115,7 +121,7 @@ export default function Home() {
                   NILAI KAMI
                 </div>
                 <ul className="font-fredoka text-[7px] md:text-[18px] lg:text-[24px] pr-[1rem] md:pr-[2rem] pl-[2rem] md:pl-[3rem] list-disc text-justify">
-                  <li>Tradisi: Menjaga warisan budaya lontong</li>  
+                  <li>Tradisi: Menjaga warisan budaya lontong</li>
                   <li>Gotong Royong: Mengutamakan kebersamaan</li>
                   <li>Inovasi: Berkembang tanpa melupakan akar</li>
                   <li>Kualitas: Menjaga mutu produk</li>
@@ -135,7 +141,7 @@ export default function Home() {
               TOKOH-TOKOH PENTING
             </div>
             {/* Slides */}
-            <div
+            {/* <div
                 className="flex transition-transform duration-500 w-full"
                 style={{ transform: `translateX(-${current * 100}%)` }}
             >
@@ -161,18 +167,18 @@ export default function Home() {
                   <p className="mt-[2rem] text-[12px] md:text-[16px] lg:text-[16px] w-1/2 text-ellipsis font-fredoka text-white-1">{slide.description}</p>
                 </div>
                 ))}
-            </div>
-            
+            </div> */}
+
             {/* Navigation Buttons */}
-            <button onClick={prevSlide} className="absolute left-[1rem] md:left-[2rem] top-1/2 -translate-y-1/2 transition p-2 rounded-full z-10">
+            {/* <button onClick={prevSlide} className="absolute left-[1rem] md:left-[2rem] top-1/2 -translate-y-1/2 transition p-2 rounded-full z-10">
               <img src={LeftButton} className="scale-50 lg:scale-75" />
             </button>
             <button onClick={nextSlide} className="absolute right-[1rem] md:right-[2rem] top-1/2 -translate-y-1/2 transition p-2 rounded-full z-10">
               <img src={RightButton} className="scale-50 lg:scale-75" />
-            </button>
+            </button> */}
 
             {/* Dots */}
-            <div className="mt-[0rem] md:mt-[1rem] h-[2rem] items-center flex">
+            {/* <div className="mt-[0rem] md:mt-[1rem] h-[2rem] items-center flex">
               <div className="absolute w-full flex justify-center gap-3">
               {slides.map((_, idx) => (
                 <button
@@ -184,14 +190,24 @@ export default function Home() {
                 />
               ))}
               </div>
+            </div> */}
+            <div className="px-[1rem] md:px-[2rem]">
+              <div className="rounded-[2rem] h-[25rem] md:h-[25rem] lg:h-[40rem] w-full bg-white mx-auto mt-[4rem] mb-[4rem]">
+                <div className="flex flex-col h-full items-center justify-center">
+                  {/* <img src={Logo} /> */}
+                  <p className="text-[16px] md:text-[16px] lg:text-[24px] font-fredoka px-[1rem] md:px-[2rem]">
+                    Tunggu ya, quotesnya masih dalam proses produksi...
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
-            
+
           {/* Slide 4 - Location */}
           <div className="flex flex-row mt-[8rem] md:mt-[12rem] mb-[4rem] px-[1rem] md:px-[2rem] md:gap-[2rem]">
             {/* Parallax image with overlay */}
             <div
-              className="relative w-1/2 rounded-[1rem] aspect-square bg-fixed bg-center bg-cover"
+              className="relative w-1/2 rounded-[1rem] aspect-square bg-center bg-cover"
               style={{ backgroundImage: `url(${Location})` }}
             >
               <div className="absolute inset-0 bg-gradient-to-b from-transparent to-yellow-3 opacity-50 rounded-b-[1rem]"></div>
@@ -202,13 +218,14 @@ export default function Home() {
                 KUNJUNGI KAMI
               </div>
               <div className="font-fredoka text-white-1 text-[10px] md:text-[18px] lg:text-[24px] text-ellipsis text-justify">
-                Kampung Lontongku terletak di Jalan 12, Kelurahan Wonokusumo, Kecamatan Semampir, Surabaya. Kami tunggu kedatanganmu ya~ 
+                Kampung Lontongku terletak di Jalan 12, Kelurahan Wonokusumo,
+                Kecamatan Semampir, Surabaya. Kami tunggu kedatanganmu ya~
               </div>
 
               <a href="/aboutUs">
                 <div className="relative text-[14px] md:text-[16px] lg:text-[24px] w-fit h-[2rem] md:h-[3rem] mt-4 rounded-[2rem] overflow-hidden group">
                   <div className="absolute inset-0 bg-white-1 transition-all duration-500 before:absolute before:inset-0 before:w-0 before:bg-white-3 before:transition-all before:duration-500 group-hover:before:w-full"></div>
-                  <div className="relative flex items-center justify-center text-white px-[1rem] py-[6px] font-fredoka font-semibold h-full">            
+                  <div className="relative flex items-center justify-center text-white px-[1rem] py-[6px] font-fredoka font-semibold h-full">
                     <p className="text-blue-4">G</p>
                     <p className="text-red-1">o</p>
                     <p className="text-yellow-4">o</p>
@@ -217,24 +234,46 @@ export default function Home() {
                     <p className="text-red-1">e</p>
                     <p>&nbsp;</p>
                     <p className="text-gray-1">Maps</p>
-                    
+
                     <svg
                       className="w-6 h-4 opacity-30 text-gray-2 ml-[1rem]"
                       viewBox="0 0 26 12"
                       fill="none"
                       xmlns="http://www.w3.org/2000/svg"
                     >
-                      <path d="M5.5 6L23.5 6" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" />
-                      <path d="M19 1.5L23.5 6L19 10.5" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" />
-                      <path d="M10 1.5L14.5 6L10 10.5" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" />
-                      <path d="M1 1.5L5.5 6L1 10.5" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" />
+                      <path
+                        d="M5.5 6L23.5 6"
+                        stroke="currentColor"
+                        strokeWidth="1.25"
+                        strokeLinecap="round"
+                      />
+                      <path
+                        d="M19 1.5L23.5 6L19 10.5"
+                        stroke="currentColor"
+                        strokeWidth="1.25"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
+                      <path
+                        d="M10 1.5L14.5 6L10 10.5"
+                        stroke="currentColor"
+                        strokeWidth="1.25"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
+                      <path
+                        d="M1 1.5L5.5 6L1 10.5"
+                        stroke="currentColor"
+                        strokeWidth="1.25"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
                     </svg>
                   </div>
                 </div>
               </a>
             </div>
           </div>
-          
 
           <Footer />
         </div>

@@ -9,7 +9,9 @@ import Background1 from "../assets/landingPage/placeHolder1.jpg"
 import Background2 from "../assets/landingPage/placeHolder2.jpg"
 
 // Slide 2
-import Lontong from "../assets/landingPage/lontong.png"
+import AboutUsLogo from "../assets/landingPage/aboutUs.png"
+import BeritaTerbaruLogo from "../assets/landingPage/beritaTerbaru.png"
+import KontakKamiLogo from "../assets/landingPage/kontak.png"
 import LeftButton from "../assets/landingPage/leftButton.svg"
 import RightButton from "../assets/landingPage/rightButton.svg"
 
@@ -27,22 +29,25 @@ import KucingTidur from "../assets/logo.gif"
 export default function Home() {
   const slides = [
     {
-      image: Lontong,
+      image: AboutUsLogo,
       href: "/tentangKami",
       title: "TENTANG KAMI",
-      description: "Cari tahu lebih banyak tentang kampung kami yuk! Bisa kamu lakukan dengan klik tombol di atas ya~",
+      description:
+        "Cari tahu lebih banyak tentang kampung kami yuk! Bisa kamu lakukan dengan klik tombol di atas ya~",
     },
     {
-      image: Lontong,
+      image: BeritaTerbaruLogo,
       href: "/berita",
       title: "BERITA TERBARU",
-      description: "Ikuti berita terbaru agar kamu ga ketinggalan informasi di komunitas kami!",
+      description:
+        "Ikuti berita terbaru agar kamu ga ketinggalan informasi di komunitas kami!",
     },
     {
-      image: Lontong,
+      image: KontakKamiLogo,
       href: "/kontak",
       title: "KONTAK KAMI",
-      description: "Ikuti berita terbaru agar kamu ga ketinggalan informasi di komunitas kami!",
+      description:
+        "Ikuti berita terbaru agar kamu ga ketinggalan informasi di komunitas kami!",
     },
   ];
 
@@ -158,7 +163,7 @@ export default function Home() {
             {/* md and above */}
             <div className="hidden md:flex mt-[2rem] justify-between items-center text-center">
               <div className="w-1/3 px-[2rem] border-white-3 border-[1px]">
-                <img src={Lontong} className="w-full"></img>
+                <img src={AboutUsLogo} className="w-full"></img>
 
                 <div className="text-center md:text-[24px] lg:text-[36px] font-troy">
                   <p>TENTANG</p>
@@ -214,7 +219,7 @@ export default function Home() {
               </div>
 
               <div className="w-1/3 px-[2rem] border-white-3 border-[1px]">
-                <img src={Lontong} className="w-full"></img>
+                <img src={BeritaTerbaruLogo} className="w-full"></img>
 
                 <div className="text-center md:text-[24px] lg:text-[36px] font-troy">
                   <p>BERITA</p>
@@ -270,7 +275,7 @@ export default function Home() {
               </div>
 
               <div className="w-1/3 px-[2rem] border-white-3 border-[1px]">
-                <img src={Lontong} className="w-full"></img>
+                <img src={KontakKamiLogo} className="w-full"></img>
 
                 <div className="text-center md:text-[24px] lg:text-[36px] font-troy">
                   <p>KONTAK</p>
@@ -490,7 +495,7 @@ export default function Home() {
                 </div>
               </div>
 
-              <div className="h-[125rem] md:h-[150rem] lg:h-[220rem] relative w-1/3 max-w-1/3">
+              <div className="h-[120rem] md:h-[150rem] lg:h-[220rem] relative w-1/3 max-w-1/3">
                 <div className="z-1 sticky top-[1rem] md:top-[1rem] lg:top-[2rem] w-full h-[20rem] md:h-[25rem] lg:h-[35rem] items-center flex">
                   <img
                     src={Bingkai}
@@ -592,7 +597,7 @@ export default function Home() {
             <div className="px-[1rem] md:px-[2rem]">
               <div className="rounded-[2rem] h-[25rem] md:h-[25rem] lg:h-[40rem] w-full bg-white mx-auto mt-[4rem] mb-[4rem]">
                 <div className="flex flex-col h-full items-center justify-center">
-                  <img src={Logo} />
+                  {/* <img src={Logo} /> */}
                   <p className="text-[16px] md:text-[16px] lg:text-[24px] font-fredoka px-[1rem] md:px-[2rem]">
                     Tunggu ya, videonya masih dalam proses produksi...
                   </p>
