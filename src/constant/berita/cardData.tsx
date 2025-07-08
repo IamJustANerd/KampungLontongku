@@ -62,11 +62,11 @@ export interface NewsItem {
   
 export const beritaCardData: NewsItem[] = [
   {
-    id: "Lontong-Level-Up",
+    id: "lontong-level-up",
     title:
       "LONTONG LEVEL UP: DIGITALISASI & INOVASI - MEMBAWA BUDAYA LONTONG KE ERA DIGITAL",
     thumbnail: Berita2b,
-    author: "Nicholas",
+    author: "Yudistira",
     authorImg: Sigma,
     date: new Date(2025, 4, 1),
     contentText: [
@@ -91,10 +91,10 @@ export const beritaCardData: NewsItem[] = [
     tags: ["Pelatihan", "Digitalisasi", "Branding"],
   },
   {
-    id: "Lontong-Experience-Day",
+    id: "lontong-experience-day",
     title: "LONTONG EXPERIENCE DAY - LESTARIKAN BUDAYA DAN LEZATNYA LONTONG",
     thumbnail: Berita1d,
-    author: "Nicholas",
+    author: "Yudistira",
     authorImg: Sigma,
     date: new Date(2025, 4, 3),
     contentText: [
@@ -116,11 +116,11 @@ export const beritaCardData: NewsItem[] = [
     tags: ["Pelatihan", "Budaya"],
   },
   {
-    id: "Ekonomi-Sirkular",
+    id: "ekonomi-sirkular",
     title:
       "EKONOMI SIRKULAR - SOLUSI UNTUK KEBERLANJUTAN SUMBER DAYA DI KAMPUNG LONTONGKU",
     thumbnail: Berita3a,
-    author: "Nicholas",
+    author: "Yudistira",
     authorImg: Sigma,
     date: new Date(2025, 4, 3),
     contentText: [
@@ -134,10 +134,10 @@ export const beritaCardData: NewsItem[] = [
     tags: ["Pelatihan", "Ekonomi", "Talk Show"],
   },
   {
-    id: "Lontong-Heritage-Day",
+    id: "lontong-heritage-day",
     title: "LONTONG HERITAGE DAY - FESTIVAL BUDAYA LONTONG DAN UMKM LOKAL",
     thumbnail: Berita4o,
-    author: "Nicholas",
+    author: "Yudistira",
     authorImg: Sigma,
     date: new Date(2025, 4, 12),
     contentText: [

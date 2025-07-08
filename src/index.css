@@ -10,6 +10,10 @@
   --color-green-3: #556B2F;
   --color-green-4: #0F9D58;
   --color-green-5: #25D366;
+  --color-green-6: #3e5e33;
+  --color-green-7: #598972;
+  --color-green-8: #3c6832;
+  --color-green-9: #265a2b;
   --color-white-1: #F5F5DC;
   --color-white-2: #FFFFF0;
   --color-white-3: #E0E0C0;
@@ -19,14 +23,22 @@
   --color-brown-4: #5C3317;
   --color-brown-5: #F0D2B0;
   --color-brown-6: #B8860B;
+  --color-brown-7: #c87800;
+  --color-brown-8: #804a08;
   --color-blue-1: #B0E0E6;
   --color-blue-2: #D0F0F8;
   --color-blue-3: #6CA6B7;
   --color-blue-4: #4285F4;
+  --color-blue-5: #0066AE;
+  --color-blue-6: #8cacf9;
+  --color-purple-1: #645c9c;
+  --color-purple-2: #292a52;
+  --color-purple-3: #9C7CF6;
   --color-yellow-1: #FFD700;
   --color-yellow-2: #FFF8B0;
   --color-yellow-3: #B8860B;
   --color-yellow-4: #FBBB05;
+  --color-yellow-5: #e3b211;
   --color-red-1: #E94335;
   --color-gray-1: #757575;
   --color-gray-2: #9E9E9E;
@@ -34,6 +46,10 @@
   --font-garamond: "garamond";
   --font-fredoka: "fredoka";
   --font-troy: "troy";
+
+  --breakpoint-xs: 30rem;
+  --breakpoint-2xl: 96rem;
+  --breakpoint-3xl: 112rem;
 }
 
 @font-face {

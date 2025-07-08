@@ -17,7 +17,7 @@ const router = createBrowserRouter([
         element: <Home />,
       },
       {
-        path: "/tentangKami",
+        path: "/tentang-kami",
         element: <AboutUs />,
       },
       {

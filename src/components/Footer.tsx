@@ -5,15 +5,14 @@ function Footer() {
     <>
       <footer className="px-4 pt-12 pb-8 bg-white select-none font-fredoka">
         <div className="container flex flex-col justify-between max-w-6xl px-4 mx-auto overflow-hidden lg:flex-row">
-          <div className="w-full pl-0 mr-4 text-left lg:w-1/4 sm:text-center sm:pl-0 lg:text-left">
-            <a
-              href="/"
-              className="flex justify-start text-left sm:text-center lg:text-left sm:justify-center lg:justify-start"
+          <div className="w-full pl-0 mr-4 lg:w-1/4 text-center sm:pl-0 lg:text-left">
+            <div
+              className="flex text-center lg:text-left justify-center lg:justify-start"
             >
-              <span className="flex items-start sm:items-center mt-2">
+              <span className="flex items-start sm:items-center max-w-[50%] lg:max-w-[100%] mt-2">
                 <img src={Logo}></img>
               </span>
-            </a>
+            </div>
             <p className="mt-6 mr-4 text-base text-green-1">
               "Kampung Lontongku – Surga Lontong Nusantara"
             </p>
@@ -33,7 +32,7 @@ function Footer() {
               </li>
               <li>
                 <a
-                  href="/tentangKami"
+                  href="/tentang-kami"
                   className="inline-block px-3 py-2 no-underline hover:text-green-3"
                 >
                   Tentang Kami

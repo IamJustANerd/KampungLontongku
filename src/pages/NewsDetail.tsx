@@ -18,7 +18,7 @@ export default function NewsDetail() {
   if (!newsItem) return null;
 
   return (
-    <div className="bg-yellow-2 min-h-screen">
+    <div className="bg-white-1 min-h-screen">
       <NavBar />
 
       {/* Thumbnail Image */}
@@ -37,14 +37,14 @@ export default function NewsDetail() {
             {newsItem.tags.map((tag, i) => (
               <span
                 key={i}
-                className="text-xs font-fredoka bg-yellow-3 text-white px-2 py-1 rounded"
+                className="text-xs font-fredoka bg-green-1 text-white px-2 py-1 rounded"
               >
                 {tag}
               </span>
             ))}
           </div>
 
-          <h1 className="text-[32px] md:text-[48px] font-troy text-yellow-3 mb-4">
+          <h1 className="text-[32px] md:text-[48px] font-troy text-green-1 mb-4">
             {newsItem.title}
           </h1>
 
@@ -57,10 +57,10 @@ export default function NewsDetail() {
               />
             )}
             <div>
-              <p className="text-sm font-fredoka text-yellow-3">
+              <p className="text-sm font-fredoka text-green-1">
                 {newsItem.author}
               </p>
-              <p className="text-xs text-gray-500">
+              <p className="text-xs text-green-3">
                 {newsItem.date.toLocaleDateString("id-ID", {
                   day: "numeric",
                   month: "long",
@@ -76,7 +76,7 @@ export default function NewsDetail() {
           {newsItem.contentText.map((paragraph, index) => (
             <p
               key={index}
-              className="mb-4 text-gray-700 text-[16px] md:text-[20px] lg:text-[24px]"
+              className="mb-4 text-green-1 text-[16px] md:text-[20px] lg:text-[24px]"
             >
               {paragraph}
             </p>
@@ -86,7 +86,7 @@ export default function NewsDetail() {
         {/* Dokumentasi Gallery */}
         {newsItem.dokumentasi.length > 0 && (
           <div className="mt-[1rem] md:mt-[2rem] mb-[1rem] md:mb-[2rem]">
-            <h2 className="text-[32px] md:text-[48px] font-troy text-yellow-3 mb-[1rem] md:mb-[2rem]">
+            <h2 className="text-[32px] md:text-[48px] font-troy text-green-1 mb-[1rem] md:mb-[2rem]">
               Dokumentasi
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[1rem] md:gap-[2rem]">
@@ -107,7 +107,7 @@ export default function NewsDetail() {
       {/* Back button */}
       <a href="/berita">
         <div className="relative ml-[1rem] md:ml-[2rem] text-[14px] md:text-[16px] lg:text-[24px] w-fit h-[2rem] md:h-[3rem] mt-4 mb-[1rem] md:mb-[2rem] rounded-[2rem] overflow-hidden group">
-          <div className="absolute inset-0 bg-yellow-3 transition-all duration-500 before:absolute before:inset-0 before:w-0 before:bg-brown-1 before:transition-all before:duration-500 group-hover:before:w-full"></div>
+          <div className="absolute inset-0 bg-green-2 transition-all duration-500 before:absolute before:inset-0 before:w-0 before:bg-green-1 before:transition-all before:duration-500 group-hover:before:w-full"></div>
           <div className="relative flex items-center justify-center text-white px-[1rem] py-[6px] font-fredoka h-full">
             <p>Kembali</p>
 

@@ -29,7 +29,7 @@ export default function Home() {
   const slides = [
     {
       image: AboutUsLogo,
-      href: "/tentangKami",
+      href: "/tentang-kami",
       title: "TENTANG KAMI",
       description:
         "Cari tahu lebih banyak tentang kampung kami yuk! Bisa kamu lakukan dengan klik tombol di atas ya~",
@@ -60,6 +60,13 @@ export default function Home() {
     setCurrent((prev) => (prev - 1 + slides.length) % slides.length);
   };
 
+  const scrollToVideo = () => {
+    const videoElement = document.getElementById("video");
+    if (videoElement) {
+      videoElement.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <>
       <div className="bg-light">
@@ -75,7 +82,7 @@ export default function Home() {
             />
           </div>
 
-          <div className="z-1 text-[36px] md:text-[36px] lg:text-[48px] text-yellow-1 font-semibold leading-[1.2] mt-[1rem] md:mt-[2rem] w-full flex flex-row justify-between">
+          <div className="z-1 text-[36px] md:text-[36px] lg:text-[48px] text-yellow-1 font-semibold leading-[1.2] mt-[2rem] md:mt-[2rem] w-full flex flex-row justify-between">
             <div className="flex w-0 md:w-[50%] md:max-w-[50%]"></div>
             <div className="flex flex-col w-[100%] md:w-[50%] md:max-w-[50%] md:pr-[2rem] pl-[1rem] md:pl-[0rem] md:items-baseline">
               <div className="font-troy [text-shadow:_-1px_-1px_0_#B8860B,1px_-1px_0_#B8860B,_-1px_1px_0_#B8860B,1px_1px_0_#B8860B]">
@@ -91,53 +98,57 @@ export default function Home() {
                 </span>
               </div>
 
-              <div className="font-troy [text-shadow:_-1px_-1px_0_#B8860B,1px_-1px_0_#B8860B,_-1px_1px_0_#B8860B,1px_1px_0_#B8860B]">
-                LONTONGKU
+              <div>
+                <span className="font-troy text-green-1 [text-shadow:_-1px_-1px_0_#3e5e33,1px_-1px_0_#3e5e33,_-1px_1px_0_#3e5e33,1px_1px_0_#3e5e33]">
+                  LONTONG
+                </span>
+                <span className="font-troy text-brown-7 text-[28px] md:text-[28px] lg:text-[40px] [text-shadow:_-1px_-1px_0_#804a08,1px_-1px_0_#804a08,_-1px_1px_0_#804a08,1px_1px_0_#804a08]">
+                  #KU
+                </span>
               </div>
 
-              <a href="/aboutUs">
-                <div
-                  className="text-[16px] md:text-[16px] lg:text-[24px] rounded-[2rem] mt-[1rem] w-fit px-[1rem] py-[6px] flex flex-row items-center
-                              transition duration-300 ease-in-out
-                              text-green-1 bg-white-1 hover:text-white-1 hover:bg-green-1"
+              <div
+                onClick={scrollToVideo} // Add this
+                className="text-[16px] md:text-[16px] lg:text-[24px] rounded-[2rem] mt-[1rem] w-fit px-[1rem] py-[6px] flex flex-row items-center
+            transition duration-300 ease-in-out
+            text-green-1 bg-white-1 hover:text-white-1 hover:bg-green-1 cursor-pointer" // Added cursor-pointer
+              >
+                Selengkapnya
+                <svg
+                  className="w-6 h-3 md:w-6 lg:w-8 md:h-3 lg:h-4 opacity-60 ml-[1rem]"
+                  viewBox="0 0 26 12"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
                 >
-                  Selengkapnya
-                  <svg
-                    className="w-6 h-3 md:w-6 lg:w-8 md:h-3 lg:h-4 opacity-60 ml-[1rem]"
-                    viewBox="0 0 26 12"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M5.5 6L23.5 6"
-                      stroke="currentColor"
-                      strokeWidth="1.25"
-                      strokeLinecap="round"
-                    />
-                    <path
-                      d="M19 1.5L23.5 6L19 10.5"
-                      stroke="currentColor"
-                      strokeWidth="1.25"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    />
-                    <path
-                      d="M10 1.5L14.5 6L10 10.5"
-                      stroke="currentColor"
-                      strokeWidth="1.25"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    />
-                    <path
-                      d="M1 1.5L5.5 6L1 10.5"
-                      stroke="currentColor"
-                      strokeWidth="1.25"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    />
-                  </svg>
-                </div>
-              </a>
+                  <path
+                    d="M5.5 6L23.5 6"
+                    stroke="currentColor"
+                    strokeWidth="1.25"
+                    strokeLinecap="round"
+                  />
+                  <path
+                    d="M19 1.5L23.5 6L19 10.5"
+                    stroke="currentColor"
+                    strokeWidth="1.25"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                  <path
+                    d="M10 1.5L14.5 6L10 10.5"
+                    stroke="currentColor"
+                    strokeWidth="1.25"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                  <path
+                    d="M1 1.5L5.5 6L1 10.5"
+                    stroke="currentColor"
+                    strokeWidth="1.25"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </div>
             </div>
           </div>
 
@@ -148,7 +159,7 @@ export default function Home() {
               <div className="flex w-0 md:w-[50%] md:max-w-[50%]"></div>
 
               <div className="mt-[1rem] md:mt-[2rem] flex w-[100%] md:w-[50%] md:max-w-[50%] pl-[1rem] md:pl-[0rem] pr-[1rem] md:pr-[2rem]">
-                <div className="text-ellipsis text-justify w-[25rem] text-[16px] md:text-[14px] lg:text-[16px] font-fredoka">
+                <div className="text-ellipsis text-green-1 text-justify w-[25rem] text-[16px] md:text-[14px] lg:text-[16px] font-fredoka">
                   Kampung Lontongku berada di Kelurahan Wonokusumo, Kecamatan
                   Semampir, Kota Surabaya. Nama 'Kampung Lontongku' sendiri
                   diberikan secara resmi pada tahun 2006 oleh Ibu Tri
@@ -161,15 +172,15 @@ export default function Home() {
             {/* Sections (tampilannya bergantung pada ukuran device) */}
             {/* md and above */}
             <div className="hidden md:flex mt-[2rem] justify-between items-center text-center">
-              <div className="w-1/3 px-[2rem] border-white-3 border-[1px]">
+              <div className="w-1/3 px-[2rem] py-[2rem] border-white-3 border-[1px]">
                 <img src={AboutUsLogo} className="w-full"></img>
 
-                <div className="text-center md:text-[24px] lg:text-[36px] font-troy">
+                <div className="text-center md:text-[24px] text-green-1 lg:text-[36px] font-troy">
                   <p>TENTANG</p>
                   <p>KAMI</p>
                 </div>
 
-                <a href="/tentangKami">
+                <a href="/tentang-kami">
                   <div className="relative mx-auto w-[6rem] h-[2rem] mt-4 rounded-[2rem] overflow-hidden group">
                     <div className="absolute inset-0 bg-green-2 transition-all duration-500 before:absolute before:inset-0 before:w-0 before:bg-green-1 before:transition-all before:duration-500 group-hover:before:w-full"></div>
                     <div className="relative flex items-center justify-center text-white text-[15px] font-fredoka font-semibold h-full">
@@ -211,16 +222,16 @@ export default function Home() {
                   </div>
                 </a>
 
-                <div className="mt-4 font-fredoka md:text-[14px] lg:text-[16px] h-[10rem]">
+                <div className="mt-4 text-green-1  font-fredoka md:text-[14px] lg:text-[16px] h-[10rem]">
                   Cari tahu lebih banyak tentang kampung kami yuk! Bisa kamu
                   lakukan dengan klik tombol di atas ya~
                 </div>
               </div>
 
-              <div className="w-1/3 px-[2rem] border-white-3 border-[1px]">
+              <div className="w-1/3 px-[2rem] py-[2rem] border-white-3 border-[1px]">
                 <img src={BeritaTerbaruLogo} className="w-full"></img>
 
-                <div className="text-center md:text-[24px] lg:text-[36px] font-troy">
+                <div className="text-center md:text-[24px] text-green-1 lg:text-[36px] font-troy">
                   <p>BERITA</p>
                   <p>TERBARU</p>
                 </div>
@@ -267,16 +278,16 @@ export default function Home() {
                   </div>
                 </a>
 
-                <div className="mt-4 font-fredoka md:text-[14px] lg:text-[16px] h-[10rem]">
+                <div className="mt-4 text-green-1 font-fredoka md:text-[14px] lg:text-[16px] h-[10rem]">
                   Ikuti berita terbaru agar kamu ga ketinggalan informasi di
                   komunitas kami!
                 </div>
               </div>
 
-              <div className="w-1/3 px-[2rem] border-white-3 border-[1px]">
+              <div className="w-1/3 px-[2rem] py-[2rem] border-white-3 border-[1px]">
                 <img src={KontakKamiLogo} className="w-full"></img>
 
-                <div className="text-center md:text-[24px] lg:text-[36px] font-troy">
+                <div className="text-center md:text-[24px] text-green-1 lg:text-[36px] font-troy">
                   <p>KONTAK</p>
                   <p>KAMI</p>
                 </div>
@@ -323,7 +334,7 @@ export default function Home() {
                   </div>
                 </a>
 
-                <div className="mt-4 font-fredoka md:text-[14px] lg:text-[16px] h-[10rem]">
+                <div className="mt-4 text-green-1  font-fredoka md:text-[14px] lg:text-[16px] h-[10rem]">
                   Jika kamu tertarik untuk membeli lontong kami, silakan hubungi
                   kami melalui tombol di atas ya~
                 </div>
@@ -346,10 +357,10 @@ export default function Home() {
                       <img
                         src={slide.image}
                         alt={`Slide ${idx}`}
-                        className="w-full px-[2rem] rounded-lg"
+                        className="w-full max-w-[50%] px-[2rem] rounded-lg"
                       />
 
-                      <p className="mt-4 text-[24px] font-troy text-black">
+                      <p className="mt-4 text-[24px] font-troy text-green-1">
                         {slide.title}
                       </p>
 
@@ -396,7 +407,7 @@ export default function Home() {
                         </div>
                       </a>
 
-                      <p className="mt-2 text-[16px] font-fredoka text-black ">
+                      <p className="mt-2 text-[16px] font-fredoka text-green-1">
                         {slide.description}
                       </p>
                     </div>
@@ -443,24 +454,24 @@ export default function Home() {
             <div className="absolute inset-0 bg-gradient-to-b from-transparent to-green-1 opacity-50"></div>
           </div>
 
-          {/* Slide 3 - History */}
+          {/* Slide 3 - How to Visit */}
           <div className="h-[135rem] md:h-[160rem] lg:h-[230rem] relative bg-white-1">
-            <p className="text-center text-[36px] md:text-[36px] lg:text-[48px] font-troy mt-[2rem] md:h-[5rem] lg:h-[10rem]">
+            <p className="text-center text-green-1  text-[36px] md:text-[36px] lg:text-[48px] font-troy mt-[2rem] md:h-[5rem] lg:h-[10rem]">
               TIPS MENGUNJUNGI KAMI
             </p>
 
             {/* Sticky */}
-            <div className="w-full flex flex-row mt-[4rem] md:mt-[0]">
+            <div className="w-full flex flex-row mt-[4rem] md:mt-[0] text-green-1">
               <div className="w-1/3 max-w-1/3">
                 <div className="ml-[1rem] md:ml-[2rem] font-fredoka h-[20rem] md:h-[25rem] lg:h-[35rem] pr-[1rem] md:pr-[2rem] flex flex-col items-center justify-center">
                   <div className="flex flex-col">
                     <p className="text-[24px] md:text-[36px] lg:text-[48px] text-left">
-                      1. Pakai Motor
+                      1. Pakai Motor Aja!
                     </p>
                     <p className="text-[12px] md:text-[16px] lg:text-[24px] text-ellipsis text-justify">
-                      Karena akses jalan yang terbatas, sangat disarankan untuk
-                      memakai motor sebagai media transportasi ya, biar
-                      perjalanananmu lancar
+                      Karena jalanan di sini agak terbatas, paling pas kalau
+                      kamu pakai <b>motor</b> biar perjalananmu lancar jaya
+                      sampai tujuan.
                     </p>
                   </div>
                 </div>
@@ -470,11 +481,13 @@ export default function Home() {
                 <div className="ml-[1rem] md:ml-[2rem] font-fredoka h-[20rem] md:h-[25rem] lg:h-[35rem] pr-[2rem] flex flex-col items-center justify-center">
                   <div className="flex flex-col">
                     <p className="text-[24px] md:text-[36px] lg:text-[48px] text-left">
-                      3. Jangan Datang di Sore Hari
+                      3. Datang Lebih Pagi!
                     </p>
                     <p className="text-[12px] md:text-[16px] lg:text-[24px] text-ellipsis text-justify">
-                      Umumnya, mayoritas produsen lontong beristirahat pada
-                      waktu sore
+                      Mayoritas produsen lontong di sini biasanya mulai produksi
+                      pagi-pagi dan seringnya sudah beres di siang hari. Jadi,
+                      kalau mau lihat proses pembuatannya, mending datang{" "}
+                      <b>lebih pagi!</b>
                     </p>
                   </div>
                 </div>
@@ -483,18 +496,19 @@ export default function Home() {
 
                 <div className="ml-[1rem] md:ml-[2rem] font-fredoka h-[20rem] md:h-[25rem] lg:h-[35rem] pr-[2rem] flex flex-col items-center justify-center">
                   <div className="flex flex-col">
-                    <p className="text-[24px] md:text-[36px] lg:text-[48px] text-left">
+                    <p className="text-[18px] md:text-[36px] lg:text-[48px] text-left">
                       5. Berikan Senyum Terbaikmu
                     </p>
                     <p className="text-[12px] md:text-[16px] lg:text-[24px] text-ellipsis text-justify">
-                      Di Kampung Lontongku, satu senyumanmu akan dibalas dengan
-                      seribu kehangatan~
+                      Di Kampung Lontongku, <b>satu senyumanmu</b> akan dibalas
+                      dengan seribu kehangatan dan keramahan. Jadi, jangan ragu
+                      berikan senyum terbaikmu ya!
                     </p>
                   </div>
                 </div>
               </div>
 
-              <div className="h-[120rem] md:h-[150rem] lg:h-[220rem] relative w-1/3 max-w-1/3">
+              <div className="h-[120rem] xs:h-[125rem] md:h-[150rem] lg:h-[220rem] relative w-1/3 max-w-1/3">
                 <div className="z-1 sticky top-[1rem] md:top-[1rem] lg:top-[2rem] w-full h-[20rem] md:h-[25rem] lg:h-[35rem] items-center flex">
                   <img
                     src={Bingkai}
@@ -537,11 +551,12 @@ export default function Home() {
                 <div className="mr-[2rem] font-fredoka h-[20rem] md:h-[25rem] lg:h-[35rem] pl-[2rem] flex flex-col items-center justify-center">
                   <div className="flex flex-col">
                     <p className="text-[24px] md:text-[36px] lg:text-[48px] text-right">
-                      2. Kabari Sebelum Berkunjung
+                      2. Janjian Dulu Ya!
                     </p>
                     <p className="text-[12px] md:text-[16px] lg:text-[24px] text-ellipsis text-justify">
-                      Sebelum datang, jangan lupa janjian dengan produsen
-                      lontongnya dulu ya
+                      Sebelum mampir, jangan lupa{" "}
+                      <b>kabari produsen lontongnya</b> dulu ya. Biar mereka
+                      siap-siap menyambut kedatanganmu.
                     </p>
                   </div>
                 </div>
@@ -551,12 +566,13 @@ export default function Home() {
                 <div className="mr-[2rem] font-fredoka h-[20rem] md:h-[25rem] lg:h-[35rem] pl-[2rem] flex flex-col items-center justify-center">
                   <div className="flex flex-col">
                     <p className="text-[24px] md:text-[36px] lg:text-[48px] text-right">
-                      4. Sistem Prapesan
+                      4. Sistem Pesan Dulu (Pre-Order)
                     </p>
                     <p className="text-[12px] md:text-[16px] lg:text-[24px] text-ellipsis text-justify">
-                      Kalau kamu mau beli lontong, kamu harus menghubungi
-                      produsen & pesan terlebih dahulu ya. Tujuannya adalah agar
-                      lontongnya bisa disiapin dulu oleh produsennya
+                      Kalau mau beli lontong, kamu wajib <b>pesan dulu</b> ke
+                      produsennya. Tujuannya biar produsen lontongnya bisa
+                      menyiapkan lontong pesanananmu terlebih dahulu dengan
+                      sepenuh hati~
                     </p>
                   </div>
                 </div>
@@ -576,7 +592,7 @@ export default function Home() {
 
           {/* Slide 4 - Video */}
           <div className="bg-white-1">
-            <p className="text-[24px] md:text-[24px] lg:text-[36px] font-troy text-justify md:text-center mt-[4rem] px-[1rem]">
+            <p className="text-[24px] text-green-1 md:text-[24px] lg:text-[36px] font-troy text-justify md:text-center mt-[4rem] px-[1rem]">
               Intip Keseruan Kampung Kami Yuk!
             </p>
 
@@ -593,11 +609,11 @@ export default function Home() {
                 ></iframe>
               </div>
             </div> */}
-            <div className="px-[1rem] md:px-[2rem]">
-              <div className="rounded-[2rem] h-[25rem] md:h-[25rem] lg:h-[40rem] w-full bg-white mx-auto mt-[4rem] mb-[4rem]">
+            <div className="px-[1rem] md:px-[2rem]" id="video">
+              <div className="rounded-[2rem] h-[25rem] md:h-[25rem] lg:h-[40rem] w-full bg-green-2 mx-auto mt-[4rem] mb-[4rem]">
                 <div className="flex flex-col h-full items-center justify-center">
                   {/* <img src={Logo} /> */}
-                  <p className="text-[16px] md:text-[16px] lg:text-[24px] font-fredoka px-[1rem] md:px-[2rem]">
+                  <p className="text-[16px] text-green-3 md:text-[16px] lg:text-[24px]font-fredoka px-[1rem] md:px-[2rem]">
                     Tunggu ya, videonya masih dalam proses produksi...
                   </p>
                 </div>

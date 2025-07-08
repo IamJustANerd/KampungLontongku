@@ -1,0 +1,12 @@
+{
+    "name": "react-static-server",
+    "version": "1.0.0",
+    "description": "Node.js server to serve built React static files.",
+    "main": "server.js",
+    "scripts": {
+      "start": "node server.js"
+    },
+    "dependencies": {
+      "express": "^4.19.2"
+    }
+  }
