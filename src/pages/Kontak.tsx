@@ -1,3 +1,5 @@
+import { Title, Meta } from "react-head";
+
 import NavBar from "../components/NavBar";
 import Footer from "../components/Footer";
 
@@ -15,6 +17,26 @@ const contacts = [
 export default function Home() {
   return (
     <>
+      <Title>Hubungi Kami | Kampung Lontongku</Title>
+      <Meta
+        name="description"
+        content="Hubungi produsen lontong Kampung Lontongku untuk pertanyaan atau pemesanan produk. Kami selalu siap melayani Anda."
+      />
+      <Meta
+        name="keywords"
+        content="kontak Kampung Lontongku, pemesanan lontong, hubungi kami, Kampung Lontongku, kampung lontong"
+      />
+      <Meta property="og:title" content="Hubungi Kami | Kampung Lontongku" />
+      <Meta
+        property="og:description"
+        content="Hubungi produsen lontong Kampung Lontongku untuk pertanyaan atau pemesanan produk. Kami selalu siap melayani Anda."
+      />
+      <Meta
+        property="og:image"
+        content="https://kampunglontongku.com/assets/logo.png"
+      />
+      <Meta name="twitter:card" content="summary_large_image" />
+
       <div className="relative flex flex-col bg-green-1 h-full w-full">
         <NavBar />
 

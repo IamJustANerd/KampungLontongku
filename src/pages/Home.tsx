@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Title, Meta } from "react-head";
 
 import NavBar from "../components/NavBar"
 import Footer from "../components/Footer";
@@ -69,6 +70,26 @@ export default function Home() {
 
   return (
     <>
+      <Title>Kampung Lontongku | Pusat Lontong Tradisional</Title>
+      <Meta
+        name="description"
+        content="Temukan kelezatan lontong autentik buatan warga lokal di Kampung Lontongku."
+      />
+      <Meta
+        name="keywords"
+        content="lontong, makanan tradisional, kampung lontong, Kampung Lontongku, Surabaya, Wonokusumo"
+      />
+      <Meta property="og:title" content="Kampung Lontongku" />
+      <Meta
+        property="og:description"
+        content="Pusat lontong dan kuliner tradisional dari warga lokal."
+      />
+      <Meta
+        property="og:image"
+        content="https://kampunglontongku.com/assets/logo.png"
+      />
+      <Meta name="twitter:card" content="summary_large_image" />
+
       <div className="bg-light">
         <div className="relative flex flex-col h-full w-full">
           <NavBar />

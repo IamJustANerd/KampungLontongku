@@ -1,5 +1,5 @@
 // import { useState } from "react";
-
+import { Title, Meta } from "react-head";
 import NavBar from "../components/NavBar";
 import Footer from "../components/Footer";
 
@@ -54,6 +54,26 @@ export default function Home() {
 
   return (
     <>
+      <Title>Tentang Kami | Kampung Lontongku</Title>
+      <Meta
+        name="description"
+        content="Pelajari lebih lanjut tentang Kampung Lontongku — sebuah komunitas kuliner yang memberdayakan warga lokal dengan produksi lontong tradisional."
+      />
+      <Meta
+        name="keywords"
+        content="tentang Kampung Lontongku, komunitas kuliner, makanan, Kampung Lontongku, lontong, kampung lontong"
+      />
+      <Meta property="og:title" content="Tentang Kami | Kampung Lontongku" />
+      <Meta
+        property="og:description"
+        content="Kenali sejarah dan misi Kampung Lontongku sebagai pusat produksi lontong lokal berkualitas tinggi."
+      />
+      <Meta
+        property="og:image"
+        content="https://kampunglontongku.com/assets/logo.png"
+      />
+      <Meta name="twitter:card" content="summary_large_image" />
+
       <div className="relative flex flex-col bg-green-1 h-full w-full">
         <NavBar />
 
@@ -140,8 +160,8 @@ export default function Home() {
           <div className="w-full text-center font-troy text-[24px] md:text-[48px] lg:text-[48px] px-[1rem] md:px-[2rem] text-white-1 mb-[4rem] md:mb-[2rem]">
             APA KATA MEREKA?
           </div> */}
-          {/* Slides */}
-          {/* <div
+        {/* Slides */}
+        {/* <div
                 className="flex transition-transform duration-500 w-full"
                 style={{ transform: `translateX(-${current * 100}%)` }}
             >
@@ -169,16 +189,16 @@ export default function Home() {
                 ))}
             </div> */}
 
-          {/* Navigation Buttons */}
-          {/* <button onClick={prevSlide} className="absolute left-[1rem] md:left-[2rem] top-1/2 -translate-y-1/2 transition p-2 rounded-full z-10">
+        {/* Navigation Buttons */}
+        {/* <button onClick={prevSlide} className="absolute left-[1rem] md:left-[2rem] top-1/2 -translate-y-1/2 transition p-2 rounded-full z-10">
               <img src={LeftButton} className="scale-50 lg:scale-75" />
             </button>
             <button onClick={nextSlide} className="absolute right-[1rem] md:right-[2rem] top-1/2 -translate-y-1/2 transition p-2 rounded-full z-10">
               <img src={RightButton} className="scale-50 lg:scale-75" />
             </button> */}
 
-          {/* Dots */}
-          {/* <div className="mt-[0rem] md:mt-[1rem] h-[2rem] items-center flex">
+        {/* Dots */}
+        {/* <div className="mt-[0rem] md:mt-[1rem] h-[2rem] items-center flex">
               <div className="absolute w-full flex justify-center gap-3">
               {slides.map((_, idx) => (
                 <button
@@ -191,11 +211,11 @@ export default function Home() {
               ))}
               </div>
             </div> */}
-          {/* <div className="px-[1rem] md:px-[2rem]">
+        {/* <div className="px-[1rem] md:px-[2rem]">
             <div className="rounded-[2rem] h-[25rem] md:h-[25rem] lg:h-[40rem] w-full bg-white-1 mx-auto mt-[4rem] mb-[4rem]">
               <div className="flex flex-col h-full items-center justify-center"> */}
-                {/* <img src={Logo} /> */}
-                {/* <p className="text-[16px] text-green-1 md:text-[16px] lg:text-[24px] font-fredoka px-[1rem] md:px-[2rem]">
+        {/* <img src={Logo} /> */}
+        {/* <p className="text-[16px] text-green-1 md:text-[16px] lg:text-[24px] font-fredoka px-[1rem] md:px-[2rem]">
                   Tunggu ya, quotesnya masih dalam proses produksi...
                 </p>
               </div>
