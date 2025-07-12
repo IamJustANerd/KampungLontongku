@@ -81,18 +81,18 @@ export default function Home() {
         <div className="z-1 text-white-1 leading-[1.2] mb-[30vh] md:mb-[30vh] mt-[1rem] md:mt-[20vh] lg:mt-[4rem] w-full flex flex-row justify-between">
           <div className="flex flex-col w-full">
             <div className="text-[36px] md:text-[64px] lg:text-[96px] mt-[30vh] md:mt-0 text-left md:text-center px-[1rem] md:px-[2rem]">
-              <div className="font-troy leading-[0.7]">KENALAN YUK</div>
-              <div className="font-garamond text-[36px] md:text-[60px] lg:text-[60px] leading-[1.3] md:leading-[1.8]">
+              <p className="font-troy leading-[0.7]">KENALAN YUK</p>
+              <p className="font-garamond text-[36px] md:text-[60px] lg:text-[60px] leading-[1.3] md:leading-[1.8]">
                 dengan
-              </div>
-              <div className="font-troy">KAMPUNG</div>
-              <div className="font-troy">LONTONGKU!</div>
+              </p>
+              <p className="font-troy">KAMPUNG</p>
+              <p className="font-troy">LONTONGKU!</p>
             </div>
 
-            <div className="text-[16px] md:text-[24px] lg:text-[24px] w-full md:w-1/2 h-fit mx-auto mt-[1rem] text-left md:text-center px-[1rem] md:px-[2rem] text-ellipsis">
+            <p className="text-[16px] md:text-[24px] lg:text-[24px] w-full md:w-1/2 h-fit mx-auto mt-[1rem] text-left md:text-center px-[1rem] md:px-[2rem] text-ellipsis">
               Temukan cerita, semangat, dan cita rasa khas dari kampung
               penghasil lontong yang penuh kehangatan ini
-            </div>
+            </p>
           </div>
         </div>
 
@@ -101,14 +101,14 @@ export default function Home() {
           {/* Vision */}
           <div className="w-full flex flex-row">
             <div className="w-1/2 aspect-square bg-yellow-5 text-white-1 py-[1rem] md:py-[2rem] flex flex-col items-center justify-center">
-              <div className="font-troy text-[20px] md:text-[48px] lg:text-[64px] px-[1rem] md:px-[2rem]">
+              <p className="font-troy text-[20px] md:text-[48px] lg:text-[64px] px-[1rem] md:px-[2rem]">
                 VISI KAMI
-              </div>
-              <div className="font-fredoka text-[10px] md:text-[18px] lg:text-[24px] px-[1rem] md:px-[2rem] text-ellipsis text-justify">
+              </p>
+              <p className="font-fredoka text-[10px] md:text-[18px] lg:text-[24px] px-[1rem] md:px-[2rem] text-ellipsis text-justify">
                 Kampung Lontongku berkomitmen untuk menjadi ikon kuliner
                 tradisional yang berdaya saing, berkelanjutan, dan menginspirasi
                 masyarakat dalam melestarikan warisan budaya lokal.
-              </div>
+              </p>
             </div>
             <div className="flex w-1/2 aspect-square bg-white-1 overflow-hidden items-center justify-center">
               <img src={vision} className="w-[5rem] md:w-[10rem]" />
@@ -121,9 +121,9 @@ export default function Home() {
               <img src={mission} className="w-[5rem] md:w-[10rem]" />
             </div>
             <div className="w-1/2 aspect-square bg-brown-3 text-white-1 py-[1rem] md:py-[2rem] flex flex-col items-center justify-center">
-              <div className="font-troy text-[20px] md:text-[48px] lg:text-[64px] px-[1rem] md:px-[2rem]">
+              <p className="font-troy text-[20px] md:text-[48px] lg:text-[64px] px-[1rem] md:px-[2rem]">
                 MISI KAMI
-              </div>
+              </p>
               <ul className="font-fredoka text-[7px] md:text-[18px] lg:text-[24px] pr-[1rem] md:pr-[2rem] pl-[2rem] md:pl-[3rem] list-disc text-justify">
                 <li>Melestarikan resep lontong tradisional</li>
                 <li>Memberdayakan warga melalui pelatihan dan kolaborasi</li>
@@ -137,9 +137,9 @@ export default function Home() {
           {/* Value */}
           <div className="w-full flex flex-row">
             <div className="w-1/2 aspect-square bg-yellow-3 text-white-1 py-[1rem] md:py-[2rem] flex flex-col items-center justify-center">
-              <div className="font-troy text-[20px] md:text-[48px] lg:text-[64px] px-[1rem] md:px-[2rem]">
+              <p className="font-troy text-[20px] md:text-[48px] lg:text-[64px] px-[1rem] md:px-[2rem]">
                 NILAI KAMI
-              </div>
+              </p>
               <ul className="font-fredoka text-[7px] md:text-[18px] lg:text-[24px] pr-[1rem] md:pr-[2rem] pl-[2rem] md:pl-[3rem] list-disc text-justify">
                 <li>Tradisi: Menjaga warisan budaya lontong</li>
                 <li>Gotong Royong: Mengutamakan kebersamaan</li>
@@ -234,13 +234,13 @@ export default function Home() {
           </div>
 
           <div className="w-1/2 flex flex-col px-[1rem] md:px-[2rem] my-auto">
-            <div className="font-troy text-white-1 text-[24px] md:text-[48px] lg:text-[64px] text-left">
+            <p className="font-troy text-white-1 text-[24px] md:text-[48px] lg:text-[64px] text-left">
               KUNJUNGI KAMI
-            </div>
-            <div className="font-fredoka text-white-1 text-[10px] md:text-[18px] lg:text-[24px] text-ellipsis text-justify">
+            </p>
+            <p className="font-fredoka text-white-1 text-[10px] md:text-[18px] lg:text-[24px] text-ellipsis text-justify">
               Kampung Lontongku terletak di Jalan 12, Kelurahan Wonokusumo,
               Kecamatan Semampir, Surabaya. Kami tunggu kedatanganmu ya~
-            </div>
+            </p>
 
             <a href={linkGoogleMaps}>
               <div className="relative text-[14px] md:text-[16px] lg:text-[24px] w-fit h-[2rem] md:h-[3rem] mt-4 rounded-[2rem] overflow-hidden group">

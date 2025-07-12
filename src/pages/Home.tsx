@@ -6,7 +6,8 @@ import Footer from "../components/Footer";
 // import Logo from "../assets/logo.png"
 
 // Slide 1
-import Background1 from "../assets/landingPage/placeHolder1.jpg"
+import Background1a from "../assets/landingPage/hero.jpg"
+import Background1b from "../assets/landingPage/hero2.jpg"
 import Background2 from "../assets/landingPage/placeHolder2.jpg"
 
 // Slide 2
@@ -97,36 +98,40 @@ export default function Home() {
           {/* Slide 1 - Welcome! */}
           <div className="z-0 absolute w-full md:mt-0 h-screen">
             <img
-              src={Background1}
-              className="w-full h-full object-cover"
+              src={Background1a}
+              className="w-full h-full object-cover flex md:hidden"
+              alt="Background"
+            />
+            <img
+              src={Background1b}
+              className="w-full h-full object-cover hidden md:flex"
               alt="Background"
             />
           </div>
 
-          <div className="z-1 text-[36px] md:text-[36px] lg:text-[48px] text-yellow-1 font-semibold leading-[1.2] mt-[2rem] md:mt-[2rem] w-full flex flex-row justify-between">
-            <div className="flex w-0 md:w-[50%] md:max-w-[50%]"></div>
-            <div className="flex flex-col w-[100%] md:w-[50%] md:max-w-[50%] md:pr-[2rem] pl-[1rem] md:pl-[0rem] md:items-baseline">
-              <div className="font-troy [text-shadow:_-1px_-1px_0_#B8860B,1px_-1px_0_#B8860B,_-1px_1px_0_#B8860B,1px_1px_0_#B8860B]">
+          <div className="z-1 text-[36px] md:text-[36px] lg:text-[48px] xl:text-[60px] text-yellow-1 font-semibold leading-[1.2] mt-[2rem] md:mt-[2rem] w-full flex flex-row justify-between">
+            <div className="flex flex-col md:pr-[2rem] pl-[1rem] md:pl-[2rem]">
+              <p className="font-troy [text-shadow:_-1px_-1px_0_#B8860B,1px_-1px_0_#B8860B,_-1px_1px_0_#B8860B,1px_1px_0_#B8860B]">
                 WELCOME{" "}
-              </div>
+              </p>
 
-              <div>
+              <p>
                 <span className="font-garamond text-[60px] leading-[0.5] md:leading-[0.8] [text-shadow:_-1px_-1px_0_#B8860B,1px_-1px_0_#B8860B,_-1px_1px_0_#B8860B,1px_1px_0_#B8860B]">
                   to{" "}
                 </span>
                 <span className="font-troy [text-shadow:_-1px_-1px_0_#B8860B,1px_-1px_0_#B8860B,_-1px_1px_0_#B8860B,1px_1px_0_#B8860B]">
                   KAMPUNG
                 </span>
-              </div>
+              </p>
 
-              <div>
+              <p>
                 <span className="font-troy text-green-1 [text-shadow:_-1px_-1px_0_#3e5e33,1px_-1px_0_#3e5e33,_-1px_1px_0_#3e5e33,1px_1px_0_#3e5e33]">
                   LONTONG
                 </span>
                 <span className="font-troy text-brown-7 text-[28px] md:text-[28px] lg:text-[40px] [text-shadow:_-1px_-1px_0_#804a08,1px_-1px_0_#804a08,_-1px_1px_0_#804a08,1px_1px_0_#804a08]">
                   #KU
                 </span>
-              </div>
+              </p>
 
               <div
                 onClick={scrollToVideo} // Add this
@@ -180,13 +185,13 @@ export default function Home() {
               <div className="flex w-0 md:w-[50%] md:max-w-[50%]"></div>
 
               <div className="mt-[1rem] md:mt-[2rem] flex w-[100%] md:w-[50%] md:max-w-[50%] pl-[1rem] md:pl-[0rem] pr-[1rem] md:pr-[2rem]">
-                <div className="text-ellipsis text-green-1 text-justify w-[25rem] text-[16px] md:text-[14px] lg:text-[16px] font-fredoka">
+                <p className="text-ellipsis text-green-1 text-justify w-[25rem] text-[16px] md:text-[14px] lg:text-[16px] font-fredoka">
                   Kampung Lontongku berada di Kelurahan Wonokusumo, Kecamatan
                   Semampir, Kota Surabaya. Nama 'Kampung Lontongku' sendiri
                   diberikan secara resmi pada tahun 2006 oleh Ibu Tri
                   Rismaharini, yang saat itu menjabat sebagai Wali Kota
                   Surabaya.
-                </div>
+                </p>
               </div>
             </div>
 
@@ -243,10 +248,10 @@ export default function Home() {
                   </div>
                 </a>
 
-                <div className="mt-4 text-green-1  font-fredoka md:text-[14px] lg:text-[16px] h-[10rem]">
-                  Cari tahu lebih banyak tentang kampung kami yuk! Bisa kamu
-                  lakukan dengan klik tombol di atas ya~
-                </div>
+                <p className="mt-4 text-green-1  font-fredoka md:text-[14px] lg:text-[16px] h-[10rem]">
+                  Cari tahu lebih banyak tentang Kampung Lontongku yuk! Bisa
+                  kamu lakukan dengan klik tombol di atas ya~
+                </p>
               </div>
 
               <div className="w-1/3 px-[2rem] py-[2rem] border-white-3 border-[1px]">
@@ -299,10 +304,10 @@ export default function Home() {
                   </div>
                 </a>
 
-                <div className="mt-4 text-green-1 font-fredoka md:text-[14px] lg:text-[16px] h-[10rem]">
+                <p className="mt-4 text-green-1 font-fredoka md:text-[14px] lg:text-[16px] h-[10rem]">
                   Ikuti berita terbaru agar kamu ga ketinggalan informasi di
-                  komunitas kami!
-                </div>
+                  komunitas Kampung Lontongku!
+                </p>
               </div>
 
               <div className="w-1/3 px-[2rem] py-[2rem] border-white-3 border-[1px]">
@@ -355,10 +360,10 @@ export default function Home() {
                   </div>
                 </a>
 
-                <div className="mt-4 text-green-1  font-fredoka md:text-[14px] lg:text-[16px] h-[10rem]">
-                  Jika kamu tertarik untuk membeli lontong kami, silakan hubungi
-                  kami melalui tombol di atas ya~
-                </div>
+                <p className="mt-4 text-green-1  font-fredoka md:text-[14px] lg:text-[16px] h-[10rem]">
+                  Jika kamu tertarik untuk membeli lontong di Kampung Lontongku,
+                  silakan hubungi kami melalui tombol di atas ya~
+                </p>
               </div>
             </div>
 

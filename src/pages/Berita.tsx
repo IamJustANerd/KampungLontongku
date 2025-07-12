@@ -157,20 +157,20 @@ export default function Home() {
             </div>
             <div className="flex flex-col justify-center px-[1rem] py-[1rem]">
               {/* Title */}
-              <div className="text-[40px] font-troy text-green-1 text-center">
-                <div>BERITA TERBARU</div>
-                <div className="text-[48px] font-garamond leading-[1.3]">
+              <p className="text-[40px] font-troy text-green-1 text-center">
+                <p>BERITA TERBARU</p>
+                <p className="text-[48px] font-garamond leading-[1.3]">
                   dari
-                </div>
-                <div>KAMPUNG</div>
-                <div className="leading-[1.3]">LONTONGKU</div>
-              </div>
+                </p>
+                <p>KAMPUNG</p>
+                <p className="leading-[1.3]">LONTONGKU</p>
+              </p>
 
               {/* Description */}
-              <div className="text-[16px] mt-[1rem] font-fredoka text-green-1 text-justify">
+              <p className="text-[16px] mt-[1rem] font-fredoka text-green-1 text-justify">
                 Saksikan berbagai kabar hangat dan inspiratif dari Kampung
                 Lontongku—pusat lontong, budaya, dan semangat gotong royong
-              </div>
+              </p>
             </div>
           </div>
         </div>
