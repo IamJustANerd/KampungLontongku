@@ -14,7 +14,7 @@ import value from "../assets/aboutUs/value.png";
 // import RightButton from "../assets/aboutUs/rightButton.svg"
 
 // Slide 4
-import Location from "../assets/aboutUs/lokasi.jpg";
+// import Location from "../assets/aboutUs/lokasi.jpg";
 
 const linkGoogleMaps = "https://maps.app.goo.gl/R3igKZSSzYrev6WT7";
 
@@ -61,7 +61,7 @@ export default function Home() {
       />
       <Meta
         name="keywords"
-        content="tentang Kampung Lontongku, komunitas kuliner, makanan, Kampung Lontongku, lontong, kampung lontong"
+        content="tentang Kampung Lontongku, komunitas kuliner, makanan, Kampung Lontongku, kampung lontongku, lontong, kampung lontong"
       />
       <Meta property="og:title" content="Tentang Kami | Kampung Lontongku" />
       <Meta
@@ -226,11 +226,13 @@ export default function Home() {
         {/* Slide 4 - Location */}
         <div className="flex flex-row mt-[8rem] md:mt-[12rem] mb-[4rem] px-[1rem] md:px-[2rem] md:gap-[2rem]">
           {/* Parallax image with overlay */}
-          <div
-            className="relative w-1/2 rounded-[1rem] aspect-square bg-center bg-cover"
-            style={{ backgroundImage: `url(${Location})` }}
-          >
-            <div className="absolute inset-0 bg-gradient-to-b from-transparent to-yellow-3 opacity-50 rounded-b-[1rem]"></div>
+          <div className="relative w-1/2 rounded-[1rem] aspect-square overflow-hidden">
+            <iframe
+              src="https://drive.google.com/file/d/1XK3N6IluZyQSy46o3lhRd9BjjS_XK0gB/preview"
+              allow="autoplay"
+              className="w-full h-full rounded-[1rem]"
+            ></iframe>
+            <div className="absolute inset-0 bg-gradient-to-b from-transparent to-yellow-3 opacity-50 rounded-b-[1rem] pointer-events-none"></div>
           </div>
 
           <div className="w-1/2 flex flex-col px-[1rem] md:px-[2rem] my-auto">

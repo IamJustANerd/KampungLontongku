@@ -1,5 +1,6 @@
 import NavBar from "../components/NavBar";
 import Footer from "../components/Footer";
+import { Title, Meta } from "react-head";
 import { NewsItem, beritaCardData } from "../constant/berita/cardData";
 
 // Slide 1
@@ -119,6 +120,25 @@ const NewsCard: React.FC<NewsCardProps> = ({ newsItem }) => {
 export default function Home() {
   return (
     <>
+      <Title>Berita Terbaru | Kampung Lontongku</Title>
+      <Meta
+        name="description"
+        content="Ayo temukan berita terbaru tentang Kampung Lontongku — sebuah komunitas kuliner yang memberdayakan warga lokal dengan produksi lontong tradisional."
+      />
+      <Meta
+        name="keywords"
+        content="Berita Terbaru Kampung Lontongku, komunitas kuliner, makanan, Kampung Lontongku, kampung lontongku, lontong, kampung lontong"
+      />
+      <Meta property="og:title" content="Berita Terbaru | Kampung Lontongku" />
+      <Meta
+        property="og:description"
+        content="Temukan berita terbaru tentang Kampung Lontongku sebagai pusat produksi lontong lokal berkualitas tinggi."
+      />
+      <Meta
+        property="og:image"
+        content="https://kampunglontongku.com/assets/logo.png"
+      />
+      <Meta name="twitter:card" content="summary_large_image" />
       <div className="relative flex flex-col bg-white-1 h-full w-full">
         <NavBar />
 
@@ -159,9 +179,7 @@ export default function Home() {
               {/* Title */}
               <p className="text-[40px] font-troy text-green-1 text-center">
                 <p>BERITA TERBARU</p>
-                <p className="text-[48px] font-garamond leading-[1.3]">
-                  dari
-                </p>
+                <p className="text-[48px] font-garamond leading-[1.3]">dari</p>
                 <p>KAMPUNG</p>
                 <p className="leading-[1.3]">LONTONGKU</p>
               </p>

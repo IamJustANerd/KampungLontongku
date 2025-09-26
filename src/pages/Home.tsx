@@ -78,7 +78,7 @@ export default function Home() {
       />
       <Meta
         name="keywords"
-        content="lontong, makanan tradisional, kampung lontong, Kampung Lontongku, Surabaya, Wonokusumo"
+        content="lontong, makanan tradisional, kampung lontong, Kampung Lontongku, kampung lontongku, Surabaya, Wonokusumo"
       />
       <Meta property="og:title" content="Kampung Lontongku" />
       <Meta
@@ -110,7 +110,7 @@ export default function Home() {
           </div>
 
           <div className="z-1 text-[36px] md:text-[36px] lg:text-[48px] xl:text-[60px] text-yellow-1 font-semibold leading-[1.2] mt-[2rem] md:mt-[2rem] w-full flex flex-row justify-between">
-            <div className="flex flex-col md:pr-[2rem] pl-[1rem] md:pl-[2rem]">
+            <div className="flex flex-col md:pr-[2rem] pl-[1rem] md:pl-[2rem] ml-[0rem] sm:ml-[4rem] md:ml-[6rem]">
               <p className="font-troy [text-shadow:_-1px_-1px_0_#B8860B,1px_-1px_0_#B8860B,_-1px_1px_0_#B8860B,1px_1px_0_#B8860B]">
                 WELCOME{" "}
               </p>
@@ -639,9 +639,11 @@ export default function Home() {
               <div className="rounded-[2rem] h-[25rem] md:h-[25rem] lg:h-[40rem] w-full bg-green-2 mx-auto mt-[4rem] mb-[4rem]">
                 <div className="flex flex-col h-full items-center justify-center">
                   {/* <img src={Logo} /> */}
-                  <p className="text-[16px] text-green-3 md:text-[16px] lg:text-[24px]font-fredoka px-[1rem] md:px-[2rem]">
-                    Tunggu ya, videonya masih dalam proses produksi...
-                  </p>
+                  <iframe
+                    src="https://drive.google.com/file/d/1SbM5p_xGJfyQzjsdMMNuGGLufQMYqVER/preview"
+                    allow="autoplay"
+                    className="w-full h-full rounded-[1rem]"
+                  ></iframe>
                 </div>
               </div>
             </div>

@@ -24,7 +24,7 @@ export default function Home() {
       />
       <Meta
         name="keywords"
-        content="kontak Kampung Lontongku, pemesanan lontong, hubungi kami, Kampung Lontongku, kampung lontong"
+        content="kontak Kampung Lontongku, pemesanan lontong, hubungi kami, Kampung Lontongku, kampung lontongku, kampung lontong"
       />
       <Meta property="og:title" content="Hubungi Kami | Kampung Lontongku" />
       <Meta
